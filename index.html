@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>云盘托管 - 主页 / 隐私政策 / 服务条款</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --surface:#ffffff;
+    --ink:#182230; --muted:#5a6a7f; --faint:#8494a9;
+    --line:#d9e0ea; --accent:#1a56db;
+    --radius:10px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1319; --surface:#161e28;
+      --ink:#e8edf4; --muted:#9dacc0; --faint:#71809a;
+      --line:#2b3747; --accent:#6ea8ff;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    font-size:16px;line-height:1.7;-webkit-text-size-adjust:100%}
+  a{color:var(--accent)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 16px 64px}
+
+  .topnav{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+  .topnav-in{max-width:860px;margin:0 auto;padding:0 16px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  .topnav-in::-webkit-scrollbar{display:none}
+  .topnav a{flex:0 0 auto;display:flex;align-items:center;min-height:48px;padding:0 14px;color:var(--muted);text-decoration:none;font-size:15px;font-weight:600;border-bottom:3px solid transparent}
+  .topnav a:hover{color:var(--ink)}
+  .topnav a.on{color:var(--accent);border-bottom-color:var(--accent)}
+
+  .doc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:20px}
+  .doc-sec{padding:28px 30px;border-bottom:1px solid var(--line);scroll-margin-top:64px}
+  .doc-sec:last-child{border-bottom:none}
+  .doc-sec h1{font-size:27px;margin:0 0 8px;line-height:1.35;letter-spacing:-.01em}
+  .doc-sec h2{font-size:23px;margin:0 0 6px;line-height:1.35}
+  .doc-sec h3{font-size:16.5px;margin:22px 0 6px}
+  .doc-sec p{margin:0 0 10px}
+  .doc-sec p.dim,.doc-sec li{color:var(--muted)}
+  .doc-sec ul{margin:0 0 10px;padding-left:22px}
+  .doc-sec li{margin-bottom:4px}
+  .tagline{font-size:17.5px;color:var(--muted)}
+  .purpose{font-size:18px;line-height:1.65;color:var(--ink);margin:0 0 6px}
+  .purpose strong{font-weight:700}
+  .meta-line{font-size:13.5px;color:var(--faint);margin-top:16px}
+  .data-table{width:100%;border-collapse:collapse;margin:4px 0 14px;font-size:15px}
+  .data-table th,.data-table td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  .data-table th{background:var(--bg);color:var(--ink);font-weight:600;white-space:nowrap}
+  .data-table td{color:var(--muted)}
+  .data-table td:first-child{color:var(--ink);font-weight:600}
+  @media (max-width:560px){
+    .data-table,.data-table tbody,.data-table tr,.data-table th,.data-table td{display:block;width:100%}
+    .data-table thead{display:none}
+    .data-table tr{border:1px solid var(--line);margin-bottom:10px}
+    .data-table th,.data-table td{border:none;border-bottom:1px solid var(--line);white-space:normal}
+    .data-table tr td:last-child{border-bottom:none}
+  }
+  footer{margin-top:28px;color:var(--faint);font-size:13px;text-align:center}
+  @media (max-width:560px){
+    .doc-sec{padding:22px 18px}
+    .doc-sec h1{font-size:24px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="页面导航">
+  <div class="topnav-in">
+    <a href="#home" class="on">应用主页</a>
+    <a href="#privacy">隐私政策</a>
+    <a href="#terms">服务条款</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <article class="doc">
+
+    <!-- ============ 应用主页 ============ -->
+    <section class="doc-sec" id="home">
+      <h1>云盘托管</h1>
+      <p class="purpose"><strong>云盘托管：把 Google Drive 等多个网盘集中到一个入口，统一查看、搜索、整理、上传、下载和移动文件。</strong></p>
+      <p class="tagline">集中管理多个网盘，一个入口管好所有文件。本页面无需登录即可查看。</p>
+
+      <h3>这个应用是做什么的</h3>
+      <p>「云盘托管」是一个多网盘集中管理工具。用户授权登录后，可以把 Google Drive 等多个网盘集中到「云盘托管」里统一管理，在一个界面里查看、搜索、整理、上传、下载和移动不同网盘中的文件，不用在多个网盘之间反复切换账号和页面，找文件和管理文件更省事。</p>
+
+      <h3>为什么需要访问你的 Google 数据</h3>
+      <p>为了提供上述功能，本应用会在你授权后访问以下数据：邮箱地址和基本个人资料（用于登录和识别账号）；用户授权访问的 Google Drive 文件和文件夹，包括文件名、目录结构、文件大小等基本信息，以及用户主动选择查看、上传、下载、整理或移动的文件内容，仅用于实现多网盘集中管理功能。访问严格限于完成功能所必需的范围，你可以随时在 Google 账号的「安全性 → 第三方访问权限」中撤销授权。</p>
+
+      <h3>快速入口</h3>
+      <ul>
+        <li><a href="#privacy">隐私政策</a> —— 我们如何收集、使用和保护你的数据</li>
+        <li><a href="#terms">服务条款</a> —— 使用本应用的规则与责任</li>
+      </ul>
+
+      <p class="meta-line">开发者：ziyang · 联系邮箱：boxsheep250@gmail.com</p>
+    </section>
+
+    <!-- ============ 隐私政策 ============ -->
+    <section class="doc-sec" id="privacy">
+      <h2>云盘托管 隐私政策</h2>
+      <p class="dim">生效日期：<span class="eff-date">—</span> · 发布方：ziyang</p>
+
+      <p>「云盘托管」（以下简称「本应用」）是一款多网盘集中管理工具：把 Google Drive 等多个网盘集中到一个入口，统一查看、搜索、整理、上传、下载和移动文件。本政策详细说明本应用在你使用过程中会访问哪些数据、每项数据用来做什么、数据存在哪里、保存多久、是否与第三方共享，以及你如何撤销授权和删除数据。请在使用前仔细阅读。</p>
+
+      <h3>1. 我们收集哪些数据</h3>
+      <p>本应用只在你使用 Google 账号登录并明确授权后，才会通过 Google API 访问以下数据。除下表所列内容外，本应用不收集任何其他个人信息，也不收集你的通讯录、位置、设备信息或浏览记录。</p>
+      <table class="data-table">
+        <thead>
+          <tr><th scope="col">数据类别</th><th scope="col">具体内容</th><th scope="col">来源</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>账号基本资料</td>
+            <td>你的邮箱地址、姓名和头像（Google 账号公开资料中你授权共享的部分）</td>
+            <td>Google 账号（OAuth 授权：openid、email、profile 权限范围）</td>
+          </tr>
+          <tr>
+            <td>网盘文件元数据</td>
+            <td>你授权访问的 Google Drive 文件和文件夹的文件名、文件 ID、文件类型、文件大小、创建与修改时间、所在文件夹（目录结构）、共享状态</td>
+            <td>Google Drive API</td>
+          </tr>
+          <tr>
+            <td>文件内容</td>
+            <td>仅限你主动选中并执行查看、下载、上传、移动或整理操作的文件本身的内容</td>
+            <td>Google Drive API（按你的操作逐个读取）</td>
+          </tr>
+          <tr>
+            <td>授权凭证</td>
+            <td>Google 在你授权后签发的访问令牌（access token），用于在本次使用期间代表你调用 Google API</td>
+            <td>Google OAuth 授权流程</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>说明：本应用不会在后台批量抓取你的全部文件。文件内容只有在你主动对某个文件执行查看、下载、上传、移动等操作时才会被读取；未被你选中的文件，本应用只读取其元数据用于列表展示和搜索。</p>
+
+      <h3>2. 每项数据用来做什么</h3>
+      <table class="data-table">
+        <thead>
+          <tr><th scope="col">数据类别</th><th scope="col">使用目的</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>邮箱地址与基本资料</td>
+            <td>用于登录验证和识别当前账号，在界面上显示你正在管理的是哪个 Google 账号，避免多个账号之间混淆</td>
+          </tr>
+          <tr>
+            <td>网盘文件元数据</td>
+            <td>用于在统一界面中列出、搜索、排序和整理你在各个网盘中的文件与文件夹，例如按名称搜索文件、按文件夹浏览、查看文件大小和修改时间</td>
+          </tr>
+          <tr>
+            <td>文件内容</td>
+            <td>仅用于完成你主动发起的操作：查看或预览文件、把文件下载到你的设备、把文件上传到指定网盘、在网盘之间移动或复制文件</td>
+          </tr>
+          <tr>
+            <td>授权凭证（访问令牌）</td>
+            <td>仅用于在你本次使用期间向 Google API 证明调用已获你授权；不用于任何其他目的</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>上述数据仅用于实现「多网盘集中管理」这一功能本身。我们不会将你的 Google 用户数据用于广告投放、用户画像、市场营销、信用评估，也不会将其出售或用于训练任何模型。</p>
+
+      <h3>3. 数据存在哪里、保存多久</h3>
+      <ul>
+        <li><strong>不设服务器端存储：</strong>本应用不在自己的服务器或数据库中保存你的账号资料、文件元数据或文件内容。你的文件始终存放在你自己的 Google Drive（及你连接的其他网盘）中，本应用不复制、不留存副本。</li>
+        <li><strong>仅临时处理：</strong>数据只在完成你当前操作所需的时间内，于应用运行过程中临时处理（例如把文件列表加载到当前页面展示、把你选中的文件从一个网盘传输到另一个网盘）；操作完成或你退出登录后，这些临时数据即被释放。</li>
+        <li><strong>授权令牌：</strong>访问令牌仅保存在你当前会话中，用于维持本次登录状态；你退出登录、关闭会话或撤销授权后，令牌即失效，本应用无法再访问你的数据。</li>
+        <li><strong>保存期限：</strong>因为本应用不落盘保存上述数据，所以不存在长期保存期限；除法律法规另有要求外，不存在需要定期清理的留存数据。</li>
+      </ul>
+
+      <h3>4. 是否与第三方共享</h3>
+      <p>我们不会与任何第三方共享、出售、出租或转让你的用户数据。具体而言：</p>
+      <ul>
+        <li>不向广告商、数据经纪商或营销机构提供任何数据；</li>
+        <li>不把数据提供给其他应用或服务用于其自身目的；</li>
+        <li>本应用与 Google 之间的数据传输，仅限于你授权的 Google API 调用本身（即向 Google 请求你的 Drive 数据、按你的指令在 Drive 中执行操作），这是实现功能所必需的，不构成向第三方共享；</li>
+        <li>仅在以下例外情形下，我们才可能依法披露相关信息：法律法规、法院命令或主管机关的合法要求；或为保护用户与公众的人身、财产安全所必需，且以最小范围为限。</li>
+      </ul>
+
+      <h3>5. 与 Google API 政策的合规声明（Limited Use）</h3>
+      <p>本应用对通过 Google API 获取的信息的使用和转移，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>（包括其中的 Limited Use 有限使用要求）：数据仅用于提供和改进面向用户的功能，不转让、不出售给第三方，不用于广告，不允许人工读取（除非获得你的明确同意、出于安全调查或法律要求）。</p>
+
+      <h3>6. 数据安全</h3>
+      <p>本应用与 Google 之间的通信全程使用 HTTPS 加密传输；访问严格限于你授权的权限范围和完成功能所必需的最小范围；开发者不会以人工方式查看你的文件内容。我们采取合理的技术与管理措施，防止数据被未授权访问、篡改或丢失。如发生可能影响你数据安全的事件，我们会通过本页面公告或邮件方式及时通知你。</p>
+
+      <h3>7. 你的权利：撤销授权与删除数据</h3>
+      <p><strong>撤销授权：</strong>你可以随时撤销本应用对你 Google 账号的访问权限，撤销后本应用立即无法再访问你的任何数据。操作步骤：</p>
+      <ul>
+        <li>打开 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 账号 → 安全性 → 第三方访问权限</a>（myaccount.google.com/permissions）；</li>
+        <li>在列表中找到「云盘托管」，点击进入；</li>
+        <li>点击「删除所有连接」或「撤销访问权限」并确认。</li>
+      </ul>
+      <p><strong>删除数据：</strong>如前所述，本应用不在服务器端保存你的数据，撤销授权或退出登录后即无留存数据可供删除。如果你仍希望确认或要求删除与你相关的任何记录，请发送邮件至 boxsheep250@gmail.com，注明你的 Google 账号邮箱和「删除数据」字样，我们将在收到邮件后 30 天内处理完毕并邮件回复确认。</p>
+      <p><strong>其他权利：</strong>你有权随时停止使用本应用；如对本应用访问了你的哪些数据有疑问，可通过下方联系方式向我们询问，我们会如实说明。</p>
+
+      <h3>8. 未成年人</h3>
+      <p>本应用面向一般用户，不专门向未成年人提供服务，也不会有意收集未成年人的个人信息。如监护人发现未成年人在未经同意的情况下使用本应用并授权了数据访问，请通过下方联系方式联系我们，我们会协助撤销授权并处理相关数据。</p>
+
+      <h3>9. 政策的更新</h3>
+      <p>本政策如有重大变更，我们会在本页面更新内容并修改生效日期；涉及数据收集范围或使用目的的实质变化时，我们会在应用内或本页面显著位置提示。更新后你继续使用本应用，即表示你接受更新后的政策。</p>
+
+      <h3>10. 联系我们</h3>
+      <p>如对本政策或你的数据处理有任何疑问、意见或请求（包括撤销授权协助、删除数据请求），请联系：</p>
+      <ul>
+        <li>开发者：ziyang</li>
+        <li>联系邮箱：<a href="mailto:boxsheep250@gmail.com">boxsheep250@gmail.com</a></li>
+      </ul>
+      <p>我们会在合理期限内回复你的邮件，一般不超过 30 天。</p>
+    </section>
+
+    <!-- ============ 服务条款 ============ -->
+    <section class="doc-sec" id="terms">
+      <h2>云盘托管 服务条款</h2>
+      <p class="dim">生效日期：<span class="eff-date">—</span> · 服务提供方：ziyang</p>
+
+      <h3>1. 服务说明</h3>
+      <p>云盘托管是一款集中管理多个网盘的工具：集中管理多个网盘，一个入口管好所有文件。具体功能为：用户授权登录后，可以把 Google Drive 等多个网盘集中到「云盘托管」里统一管理，在一个界面里查看、搜索、整理、上传、下载和移动不同网盘中的文件，不用在多个网盘之间反复切换账号和页面，找文件和管理文件更省事。使用本服务前，你需要通过 Google 账号授权登录。</p>
+
+      <h3>2. 使用规范</h3>
+      <ul>
+        <li>你应确保有权处理你通过本应用操作的数据与文件；</li>
+        <li>不得利用本服务从事违法、侵权或干扰服务正常运行的行为；</li>
+        <li>你对自己账号下的操作及其结果负责。</li>
+      </ul>
+
+      <h3>3. 知识产权</h3>
+      <p>你上传和处理的内容，其权利仍归你或原权利人所有。本应用的代码、界面与文案的知识产权归 ziyang 所有（另有开源许可声明的部分除外）。</p>
+
+      <h3>4. 免责声明</h3>
+      <p>本服务按「现状」提供。我们会尽力保持服务稳定，但不对因网络、第三方服务（含 Google 服务）中断或变更等不可控因素造成的损失承担责任；因使用本服务处理数据产生的后果，由使用者自行承担。</p>
+
+      <h3>5. 服务的变更与终止</h3>
+      <p>我们可能根据需要调整、暂停或终止部分功能，并尽量提前在本页面公告。你也可以随时撤销 Google 授权并停止使用本服务。</p>
+
+      <h3>6. 条款的更新与联系</h3>
+      <p>本条款更新后将在本页面发布并修改生效日期。如有疑问，请联系 boxsheep250@gmail.com。</p>
+    </section>
+  </article>
+
+  <footer>云盘托管 · 开发者 ziyang · boxsheep250@gmail.com</footer>
+</div>
+
+<script>
+(function(){
+  var now = new Date();
+  var ds = now.getFullYear() + ' 年 ' + (now.getMonth()+1) + ' 月 ' + now.getDate() + ' 日';
+  document.querySelectorAll('.eff-date').forEach(function(n){ n.textContent = ds; });
+
+  // highlight nav link for the section in view
+  var links = document.querySelectorAll('.topnav a');
+  var secs = ['home','privacy','terms'].map(function(id){ return document.getElementById(id); });
+  function onScroll(){
+    var y = window.scrollY + 120, cur = 0;
+    secs.forEach(function(s, i){ if(s && s.offsetTop <= y) cur = i; });
+    links.forEach(function(a, i){ a.classList.toggle('on', i === cur); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
+</body>
+</html>
